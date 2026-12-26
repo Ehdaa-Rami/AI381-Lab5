@@ -27,7 +27,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: churn-api
-          image: ghcr.io/ehdaa-rami/ai381-lab5:6a3fd72
+          image: ghcr.io/ehdaa-rami/ai381-lab5:this-tag-does-not-exist
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
